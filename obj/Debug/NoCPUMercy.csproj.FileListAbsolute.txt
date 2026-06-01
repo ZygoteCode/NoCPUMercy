@@ -1,0 +1,4 @@
+C:\Users\utente\Desktop\Computer\Developing\Progetti\NoCPUMercy\NoCPUMercy\bin\Debug\NoCPUMercy.exe.config
+C:\Users\utente\Desktop\Computer\Developing\Progetti\NoCPUMercy\NoCPUMercy\bin\Debug\NoCPUMercy.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\NoCPUMercy\NoCPUMercy\obj\Debug\NoCPUMercy.csproj.CoreCompileInputs.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\NoCPUMercy\NoCPUMercy\obj\Debug\NoCPUMercy.exe
